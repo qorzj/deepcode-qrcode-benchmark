@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "read-in-cwd",
+      "write-in-cwd"
+    ],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "allowAll"
+  }
+}
